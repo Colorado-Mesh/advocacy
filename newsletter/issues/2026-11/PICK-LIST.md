@@ -146,9 +146,10 @@ Candidates are from PUBLIC channels only. Internal channels (#mesh-ops, #scopes,
 - [ ] **RMNP repeater letter** (JohnnyW5KV, Oct) — any reply from the park?
 
 ## 🆕 Net-new November themes (PUBLIC-sourced)
-- [ ] **Meshtastic "2.0" / Mesh Client backend change** — Zeva: next version is 2.0 due to
-      a breaking backend change (SQLite → gzipped JSON); desktop app as a separate artifact;
-      optional encrypted backups. [#software] — likely a lead/feature.
+- [ ] **Rettui 2.0** — Zeva's Reticulum text UI (a separate project from Mesh Client)
+      released v2.0.0 on Nov 16: a one-way storage change (not compatible with 1.x) plus
+      critical security patches. [#software] _(Correction: an earlier version of this list
+      mislabeled this as "Meshtastic 2.0 / Mesh Client backend change".)_
 - [ ] **MECP matures** — MECP 1.2.1; TAK-bridge location plotting; Rin working on governance/
       neutrality + a dedicated space for enhancements. [#mecp]
 - [ ] **Security & privacy reality check** — CJ/fractalhuman: MeshCore group-text packets &

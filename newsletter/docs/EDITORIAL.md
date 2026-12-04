@@ -19,9 +19,12 @@ and read by a human. This doc is the process.
    `candidates-background.json` (do-not-publish) bucket via `discord-internal.txt`.
    If a topic exists only in an internal channel, confirm it was also said
    publicly before including it.
-4. **People are credited, and never exposed.** Use handles/callsigns exactly.
-   Never publish anyone's real name, address, or private details beyond what
-   they've already shared publicly.
+4. **People are credited by the name the server shows.** Use each person's
+   server nickname exactly as it appears in the Discord server, emoji included
+   (it is the name they chose to be known by in a public server).
+   `tools/resolve-names.py` looks it up and can rewrite a draft. Do not publish
+   addresses or private details beyond what someone has shared publicly. If someone
+   asks to be credited differently, honor it.
 5. **Humans decide what ships.** The pipeline gathers, scores, and drafts. It
    never posts. A person — ideally with an admin — approves every issue.
 5. **The voice stays consistent.** Always compose against `voice-guide.md`.

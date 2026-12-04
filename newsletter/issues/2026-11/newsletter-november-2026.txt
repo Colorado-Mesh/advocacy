@@ -24,8 +24,8 @@ GENERAL NEWS
   Reticulum. It is hidden by default: turn it on in the first-run wizard, or
   later under App > Protocols. The release notes call it an early
   implementation and ask for bug reports on GitHub. There is also a #meshcom
-  channel and role on Discord. On November 21, Rin pointed to MeshCom's own
-  map, which listed about 1,800 nodes: https://meshmap.oevsv.at
+  channel and role on Discord. On November 21, NVØN -Joey 🛜 pointed to
+  MeshCom's own map, which listed about 1,800 nodes: https://meshmap.oevsv.at
 
 - MECP keeps moving. MECP (https://mecp.radio) is an emergency-messaging
   format for LoRa mesh that Mesh Client supports. The spec had reached v1.4.1
@@ -67,11 +67,12 @@ EVENTS & MEETUPS
 
 - Wardriving and MeshWars. Wardriving is a year-round effort. MeshWars runs on
   the MeshMapper app, so once MeshWars is configured, your drives upload to
-  both. nwithan8 shared two tips this month. If you want to wardrive with a
-  1-watt radio, run it as a companion, not a repeater: a companion reaches the
-  rest of the network the same way, and a repeater that keeps moving
-  interferes with MeshCore's route learning. And MeshMapper has a setting to
-  deliberately obfuscate your GPS location. New to it? Ask in #wardriving
+  both. N8GRT - M2B2 🐘 shared two tips this month. If you want to wardrive
+  with a 1-watt radio, run it as a companion, not a repeater: a companion
+  reaches the rest of the network the same way, and a repeater that keeps
+  moving interferes with MeshCore's route learning. And MeshMapper has a
+  setting to deliberately obfuscate your GPS location. New to it? Ask in
+  #wardriving
   (https://discord.com/channels/1436156966648152271/1481694714087604334),
   where members regularly help each other get set up and verify nodes.
 
@@ -108,20 +109,20 @@ MESHTASTIC
 MESHCORE
 --------
 
-- WearMesh puts MeshCore on your wrist. budt W0RMT released a first test
-  version of WearMesh, a MeshCore client for Wear OS smartwatches. The watch
-  talks straight to your companion radio over Bluetooth, with no phone needed,
-  for channel and direct messages. It needs a Wear OS 4+ watch (a Pixel Watch
-  is the development platform), a companion radio on BLE firmware, and a
-  computer with adb to sideload it. The author is looking for early testers
-  and notes the app was built with AI assistance. Release and tester guide:
+- WearMesh puts MeshCore on your wrist. WØRMT🔥 released a first test version
+  of WearMesh, a MeshCore client for Wear OS smartwatches. The watch talks
+  straight to your companion radio over Bluetooth, with no phone needed, for
+  channel and direct messages. It needs a Wear OS 4+ watch (a Pixel Watch is
+  the development platform), a companion radio on BLE firmware, and a computer
+  with adb to sideload it. The author is looking for early testers and notes
+  the app was built with AI assistance. Release and tester guide:
   https://github.com/Colorado-Mesh/wearmesh/releases/tag/v0.1.0
 
 - The mesh keeps reaching. On November 16, a wardriving packet was heard at
   both Silverthorne and La Junta:
   https://map.meshcore.coloradomesh.org/?tab=Packets&hash=0e198537cd456939&path=all.
-  On November 30, nwithan8 posted "We have reached into Utah" with a link to a
-  node on the MeshCore map:
+  On November 30, N8GRT - M2B2 🐘 posted "We have reached into Utah" with a
+  link to a node on the MeshCore map:
   https://map.meshcore.coloradomesh.org/?tab=Nodes&node=87525150-5973-40b0-9a98-e572973c0cab
 
 - New nodes on the Front Range. kynrek, who joined on November 24, announced a
@@ -129,15 +130,16 @@ MESHCORE
   PeakMesh units on order. saipan59 is planning a RAK 1W node at about 7,350
   feet in Black Forest, overlooking Colorado Springs.
 
-- FluxCore, a new MeshCore fork. beala announced FluxCore, an independent fork
-  of MeshCore. One feature: instead of discarding packets that arrive damaged,
-  it tries to recover them and logs them to a special "Damaged" channel, with
-  the damaged bytes shown as "▒". beala also previewed a ranging feature in an
-  early firmware fork: it uses time of flight, not GPS, to estimate the
-  distance between two nodes. It is early work. Announcement:
+- FluxCore, a new MeshCore fork. Alex 🆎 (KØALB) announced FluxCore, an
+  independent fork of MeshCore. One feature: instead of discarding packets
+  that arrive damaged, it tries to recover them and logs them to a special
+  "Damaged" channel, with the damaged bytes shown as "▒". Alex 🆎 (KØALB) also
+  previewed a ranging feature in an early firmware fork: it uses time of
+  flight, not GPS, to estimate the distance between two nodes. It is early
+  work. Announcement:
   https://beala.substack.com/p/fluxcore-a-new-meshcore-fork
 
-- Ideas from the Dutch MeshCore community. mplewis shared the repeater
+- Ideas from the Dutch MeshCore community. Matt 🐝 KF0EXS shared the repeater
   features listed in the Dutch MeshCore dev release notes: per-origin advert
   windows, path-prefix blocking, a dry-run mode, saved-airtime counters, rules
   for group text (block, throttle), and a configurable message-age limit.
@@ -145,17 +147,17 @@ MESHCORE
   https://github.com/Dutch-MeshCore/MeshCore/releases/tag/dmc-repeater-dev
 
 - Good to know: MeshCore is built for reach, not secrecy. When someone asked
-  whether MeshCore suits a privacy-focused group, cj gave a straight answer in
-  #meshcore
+  whether MeshCore suits a privacy-focused group, M3SHGHØST gave a straight
+  answer in #meshcore
   (https://discord.com/channels/1436156966648152271/1436175539135058082):
   group-text packets and their repeats can be seen, even when the channel and
   message contents are not known, and you can see that on the map in Mesh
-  Client. For anything that absolutely has to stay private, cj pointed to
-  Reticulum (if you need LoRa) or an encrypted messenger like Signal. Treat
+  Client. For anything that absolutely has to stay private, M3SHGHØST pointed
+  to Reticulum (if you need LoRa) or an encrypted messenger like Signal. Treat
   what you send on the public mesh as public.
 
-- Small tip from jk: you can read battery statistics from the MeshCore CLI.
-  The command reference is at
+- Small tip from jk - KF∅ZZY: you can read battery statistics from the
+  MeshCore CLI. The command reference is at
   https://docs.meshcore.io/cli_commands/#operational
 
 RETICULUM
@@ -175,7 +177,7 @@ RETICULUM
   22. Zeva also launched https://rettui.dev, with a status page for the public
   Reticulum entrypoints Zeva runs.
 
-- A driver for the truSDX. James W5PL wrote a driver that makes the truSDX a
+- A driver for the truSDX. James - W5PL wrote a driver that makes the truSDX a
   usable radio for Reticulum:
   https://github.com/jwheeler188/W5PL-truSDX-Driver
 
@@ -197,12 +199,12 @@ GEAR & FIRMWARE
   a small panel pushing an amp or two is low risk. If your solar node is
   heading into a Colorado winter, plan for this before the first hard freeze.
 
-- Dual-band, 1 watt on both. beala sent the first messages through a custom
-  WisBlock module with 915 MHz and 2.4 GHz radios, each at 1 watt.
+- Dual-band, 1 watt on both. Alex 🆎 (KØALB) sent the first messages through a
+  custom WisBlock module with 915 MHz and 2.4 GHz radios, each at 1 watt.
 
-- A neat 3D-printed case for the Heltec V4. Pete's design gives easy access to
-  the hardware pins and has a slot for an SMA dongle. An RJ11 jack carries
-  UART, a cheap way to chain other microcontroller boards.
+- A neat 3D-printed case for the Heltec V4. saipan59's design gives easy
+  access to the hardware pins and has a slot for an SMA dongle. An RJ11 jack
+  carries UART, a cheap way to chain other microcontroller boards.
 
 - A bigger battery for the T-Deck. Half Live shared a Printables model for a
   T-Deck case that fits an 8000 mAh battery and an external GPS antenna.
@@ -216,9 +218,9 @@ GEAR & FIRMWARE
   Advance with an SX1262 radio module as a touchscreen you could run Wadamesh
   or Home Assistant on, and asked whether anyone has tried it.
 
-- Watch the MeshCore release notes. Late on November 29, beala spotted a
-  commit labeled "Sec patch" on the MeshCore dev branch. It looks like
-  security fixes, but the commit came with no explanation. If a firmware
+- Watch the MeshCore release notes. Late on November 29, Alex 🆎 (KØALB)
+  spotted a commit labeled "Sec patch" on the MeshCore dev branch. It looks
+  like security fixes, but the commit came with no explanation. If a firmware
   release follows, read its notes and plan to update:
   https://github.com/meshcore-dev/MeshCore/commit/e4f89eb919dc6b749c67d057d87b0385c02d13e6
 
@@ -233,7 +235,7 @@ GET THE MESH CLIENT
 The community's free, cross-platform Mesh Client (Windows, macOS, Linux)
 speaks Meshtastic, MeshCore, and Reticulum from one window, and v6.11.0 added
 early, off-by-default support for MeshCom. It has been getting regular
-updates, and it is currently at v6.13.0. Thanks to Joey (NV0N), its lead
+updates, and it is currently at v6.13.0. Thanks to NVØN -Joey 🛜, its lead
 developer, and to the contributors testing builds. Download and release notes:
 https://colome.sh/client
 
@@ -250,8 +252,8 @@ CALL TO ACTION
 
 - Set up an observer in the Sterling and Fort Morgan area. Someone asked how
   to get MeshMapper coverage out along I-76 toward Sterling, and the answer
-  from nwithan8 was that the area needs an observer first. If you are out
-  there, or you commute through, an observer would help a lot. The guide:
+  from N8GRT - M2B2 🐘 was that the area needs an observer first. If you are
+  out there, or you commute through, an observer would help a lot. The guide:
   https://colome.sh/mcmqtt
 
 - Help build the mesh east and up. Several newcomers are offering sites: one
@@ -260,36 +262,37 @@ CALL TO ACTION
   (https://discord.com/channels/1436156966648152271/1456820628870008984) and
   help them pick equipment and locations.
 
-- Test something new. budt W0RMT needs WearMesh testers (see MeshCore above).
-  Half Live is building Grid Strike, a battleship-style multiplayer game that
-  plays over the mesh, and wants testers with a T-Deck Plus running Wadamesh:
+- Test something new. WØRMT🔥 needs WearMesh testers (see MeshCore above). Half
+  Live is building Grid Strike, a battleship-style multiplayer game that plays
+  over the mesh, and wants testers with a T-Deck Plus running Wadamesh:
   https://github.com/halflive-743/grid-strike
 
-- Help test Mesh Client. Rin put out a call for testers on November 26, ahead
-  of the next release, with test builds posted in #mesh-client-help. Watch
-  there for the next call. cj also expects to need Android and iOS testers for
-  the mobile apps (iOS needs developer mode) and hopes to get a TestFlight
-  release out.
+- Help test Mesh Client. NVØN -Joey 🛜 put out a call for testers on November
+  26, ahead of the next release, with test builds posted in #mesh-client-help.
+  Watch there for the next call. M3SHGHØST also expects to need Android and
+  iOS testers for the mobile apps (iOS needs developer mode) and hopes to get
+  a TestFlight release out.
 
 COMMUNITY SPOTLIGHT
 -------------------
 
-- budt W0RMT shipped WearMesh, kept the MeshCore-to-ATAK bridge moving, and
-  keeps connecting MECP work with the Mesh Client TAK server.
+- WØRMT🔥 shipped WearMesh, kept the MeshCore-to-ATAK bridge moving, and keeps
+  connecting MECP work with the Mesh Client TAK server.
 
-- cj ran layout tests on early iOS and Android builds of Mesh Client and walks
-  people through exporting bug reports so developers can see what went wrong.
+- M3SHGHØST ran layout tests on early iOS and Android builds of Mesh Client
+  and walks people through exporting bug reports so developers can see what
+  went wrong.
 
-- beala announced FluxCore, built a dual-band 1-watt WisBlock module, and
-  previewed time-of-flight ranging between nodes.
+- Alex 🆎 (KØALB) announced FluxCore, built a dual-band 1-watt WisBlock module,
+  and previewed time-of-flight ranging between nodes.
 
 - JohnnyW5KV marked 11 years as a ham radio operator, with first contacts on
   60 meters that night, and shared a video of a doublet antenna built for 80
   through 10 meters.
 
 - Welcome to the newcomers who got set up this month, including slushbob,
-  shadowblackRS, stinger (who is thinking about a repeater on a small piece of
-  land), kynrek (a first repeater in Firestone), and saipan59 (planning a
+  Talbot, stinger (who is thinking about a repeater on a small piece of land),
+  kynrek (a first repeater in Firestone), and saipan59 (planning a
   high-elevation node in Black Forest).
 
 AROUND THE WEB
@@ -299,7 +302,7 @@ AROUND THE WEB
   https://apps.apple.com/app/carroted-maps/id6758274987
 
 - MeshCore Open TAK user guide (a fork of the MeshCore Open app with TAK
-  features, shared by nwithan8):
+  features, shared by N8GRT - M2B2 🐘):
   https://cascadiamesh.org/meshcore-open-tak-user-guide/
 
 - Rettui website and status page: https://rettui.dev
@@ -317,14 +320,14 @@ STORY OF THE MONTH: EAST AND UP
 
 Much of the conversation about the Colorado mesh has centered on the Front
 Range. In November, the people who showed up were offering to extend it, and
-on the 30th nwithan8 announced that the mesh had reached into Utah.
+on the 30th N8GRT - M2B2 🐘 announced that the mesh had reached into Utah.
 
 On the eastern plains, a newcomer who commutes between Golden and Fort Morgan
 introduced themselves and offered to install and maintain a node on property
 in Fort Morgan. They asked the right questions: are there existing nodes
 around Hudson and Wiggins, and would Meshtastic or MeshCore be more useful out
 there? Later in the month, another member asked whether MeshMapper could cover
-the stretch from Fort Morgan to Sterling. The answer from nwithan8 was
+the stretch from Fort Morgan to Sterling. The answer from N8GRT - M2B2 🐘 was
 practical: the area needs an observer before the map can fill in. There is a
 to-do list in that exchange, and it is an open invitation.
 

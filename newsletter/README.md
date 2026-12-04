@@ -129,6 +129,7 @@ Notes:
 | `discord-guilds.txt` | Guild ALLOW-LIST — only these servers are ever touched (Colorado Mesh). |
 | `discord-exclude.txt` | Channel IDs you *can* read but don't want in the newsletter. |
 | `md-to-text.py` | Export a draft to wrapped plain text (primary alongside the markdown). |
+| `export-formats.py` | Export a draft to a standalone HTML page, an EPUB, Discord-ready messages (split under the length limit), and a blog post. |
 | `resolve-names.py` | Look up each person's server nickname and rewrite account names in a draft to match what readers see in the server. |
 | `build-pdf.py` | Optional: render a draft to a designed PDF via Browserless. |
 | `state.json` | Per-channel high-water marks (created on first Discord run). |

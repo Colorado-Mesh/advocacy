@@ -285,7 +285,12 @@ def render_signoff(inner_lines):
     # 2) classify each whole paragraph
     out = []
     for p in paras:
-        if re.search(r"nerd joke|joke of the month", p, re.I):
+        fig = _FIG_RE.match(p)
+        if fig:  # an image on its own (e.g. a donation QR code)
+            alt, src = fig.group(1).strip(), fig.group(2).strip()
+            cls = "inline-photo qr" if "qr code" in alt.lower() else "inline-photo"
+            out.append(f'<figure class="{cls}"><img src="{_embed_image(src)}" alt="{html.escape(alt)}"></figure>')
+        elif re.search(r"nerd joke|joke of the month", p, re.I):
             out.append(f'<div class="joke">{inline_md(p)}</div>')
         elif re.search(r"the prize|🎁", p, re.I):
             out.append(f'<div class="prize">{inline_md(p)}</div>')

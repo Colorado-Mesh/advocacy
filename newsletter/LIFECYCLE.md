@@ -55,6 +55,8 @@ Compose the picked topics into real prose, in the newsletter voice.
 ## Stage 3 — Text Export  ▸ **GATE 3: Final read-through**
 Export the approved markdown to plain text and give it one last read.
 - **Code:** `tools/md-to-text.py draft.md` → `issues/<month>/newsletter-<month>.txt`.
+- **Other formats:** `tools/export-formats.py draft.md` builds a standalone HTML page, an
+  EPUB, Discord-ready messages, and a blog post from the same markdown.
 - **Optional PDF:** `tools/build-pdf.py draft.md` → styled HTML
   (`templates/pdf-template.html` + `brand/`) → Browserless → PDF. Make one only if
   someone wants a printable copy. If you do, choose the Photo of the Month here

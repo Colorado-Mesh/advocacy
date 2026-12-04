@@ -133,6 +133,10 @@ None of this needs a big budget. Each site is one person with a good view and a 
 
 That is November. If you lit up a repeater, printed an enclosure, took a good drive, or finally beat a stubborn problem, tell us and it will land in the next issue. Big or small, we want it.
 
+**Keep the network running.** Donations help cover the server, email, and services costs. Scan the code or visit https://colome.sh/donate.
+
+![QR code that opens https://colome.sh/donate](photos/donate_qr_web.png)
+
 **Nerd Joke of the Month:** Why did the repeater go to therapy? Too many people kept asking it to relay their problems.
 
 **73**

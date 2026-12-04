@@ -34,7 +34,7 @@ file; a plain-text export and an optional PDF are built from it.
 
 ![The Colorado Mesh patch design, from WØRMT🔥's post in #general](photos/patches_square_web.jpg)
 
-Caption: The Colorado Mesh patch. WØRMT🔥 has a supply and is offering them for $5 each.
+Caption: The Colorado Mesh patch. WØRMT🔥 has a supply and is offering them for $5.50 each.
 
 Have a photo you are proud of, such as a build, a rooftop install, or a view from a summit? Post it in the channels and tell us it is okay to feature it, and it can be next month's newsletter.
 
@@ -46,7 +46,7 @@ Have a photo you are proud of, such as a build, a rooftop install, or a view fro
 
 ## MeshCore
 
-- **WearMesh puts MeshCore on your wrist.** WØRMT🔥 released a first test version of WearMesh, a MeshCore client for Wear OS smartwatches. The watch talks straight to your companion radio over Bluetooth, with no phone needed, for channel and direct messages. It needs a Wear OS 4+ watch (a Pixel Watch is the development platform), a companion radio on BLE firmware, and a computer with adb to sideload it. Release and tester guide: https://github.com/Colorado-Mesh/wearmesh/releases/tag/v0.1.0
+- **WearMesh puts MeshCore on your wrist.** WØRMT🔥 released a first test version of WearMesh, a MeshCore client for Wear OS smartwatches. The watch talks straight to your companion radio over Bluetooth, with no phone needed, for channel and direct messages. It needs a Wear OS 4+ watch (a Pixel Watch is the development platform), a companion radio on BLE firmware, and a computer with adb to sideload it. Release and tester guide: https://github.com/Colorado-Mesh/wearmesh/releases/tag/v0.1.0 or get it through Google Play testing in these two steps: 1) Join the tester group: https://groups.google.com/g/wearmesh-testers, 2) With the same Google account, accept the test: https://play.google.com/apps/testing/org.coloradomesh.wearmesh . Then open the Play Store on your watch and install WearMesh. Please stay opted in and keep it installed for at least 14 days: that's what gets it into the public store. Updates arrive automatically.
 - **The mesh keeps reaching.** On November 16, a wardriving packet managed to reach both Silverthorne and La Junta. Nebraska traffic keeps popping up intermittently, and right at the end of the month, observers in Grand Junction for the first time heard nodes from across the western border in Utah.
 - **New nodes on the Front Range.** Newly-joined members have announced their plans to install repeaters in Firestone, and another in Black Forest, overlooking Colorado Springs.
 - **FluxCore, a new MeshCore fork.** Alex 🆎 (KØALB) announced FluxCore, an independent fork of MeshCore, with nifty features that attempts to recover damaged data and estimate path distances without GPS. Announcement: https://beala.substack.com/p/fluxcore-a-new-meshcore-fork

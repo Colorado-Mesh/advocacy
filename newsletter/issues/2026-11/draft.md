@@ -32,7 +32,11 @@ file; a plain-text export and an optional PDF are built from it.
 
 ## Photo / Video of the Month
 
-No photo or video was selected for this issue. Have one you are proud of, such as a build, a rooftop install, or a view from a summit? Post it in the channels and tell us it is okay to feature it, and it can be next month's.
+![The Colorado Mesh patch design, from WØRMT🔥's post in #general](photos/patches_square_web.jpg)
+
+Caption: The Colorado Mesh patch. WØRMT🔥 has a supply and is offering them for $5 each, which WØRMT🔥 says is just below cost. Ask in #general. Artwork from WØRMT🔥's post on November 27.
+
+Have a photo you are proud of, such as a build, a rooftop install, or a view from a summit? Post it in the channels and tell us it is okay to feature it, and it can be next month's.
 
 ## Meshtastic
 
